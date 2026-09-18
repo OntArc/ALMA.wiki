@@ -6,9 +6,7 @@ Throughout the development of philosophy, mathematics, physics, and other natura
 
 In its early stages, philosophy grounded its accounts of cosmic origins in cosmogonic or creation-narrative frameworks; mathematics constructs self-consistent logical systems from axioms; physics derives hypotheses from experience and validates, revises, and perfects theories through experimental observation. Human cognition advances within this iterative mechanism.
 
-Yet this seemingly complete knowledge-generating mechanism harbors a deep and widely overlooked limitation. Humans interpret the world through inherited conceptual frameworks, yet rarely inquire into the nature of these concepts themselves. We define “time,” yet cannot state what time itself is; we reason about cosmic evolution, yet remain puzzled by ultimate metaphysical questions such as “what existed before the universe was born.” Such dilemmas reveal internal tensions and inherent boundaries within our present conceptual and cognitive systems.
-
-At these cognitive boundaries, there are neither settled conclusions nor well-established research paradigms. Thinkers of every epoch have confronted this intellectual predicament in the face of the unknown. Any theoretical research aiming to transcend traditional cognitive frameworks necessarily demands a fundamental paradigm leap.
+Yet beneath this seemingly comprehensive mechanism of knowledge production lies a profound and widely overlooked limitation. Human beings understand the world through established conceptual frameworks and repeatedly inquire into the nature of those concepts themselves, yet they remain trapped in this predicament: we define "time" but cannot articulate what time itself ultimately is; we model the evolution of the cosmos but continue to struggle with ultimate metaphysical questions such as "What, if anything, existed before the universe came into being?" These quandaries reveal the tensions and limits inherent in humanity's existing conceptual and cognitive systems. At these cognitive boundaries, there are neither settled conclusions nor well-established research paradigms. Thinkers of every epoch have confronted this intellectual predicament in the face of the unknown. Any theoretical research aiming to transcend traditional cognitive frameworks necessarily demands a fundamental paradigm leap.
 
 Against this background, ALMA (Arche of Being: Logically Necessary Metatheoretical Architecture) formulates its central research question: Why can conceptual systems and cognitive models subjectively constructed by humans achieve structural correspondence with objective reality and remain empirically testable? It seeks to look beyond the surface phenomena of cognition, elucidate the underlying logic of the testability of conceptual systems, and derive conclusions that point beyond existing cognitive paradigms. ALMA is a philosophical paper and an Agda machine-checked formalization in dependent type theory and category theory, two facets of one work.
 
@@ -26,9 +24,7 @@ The central contribution of ALMA lies not in its transcendental-constitutive clo
 
 早期哲学以各类创世论框架阐释宇宙本原；数学从公理出发构建自洽的逻辑系统；物理学从经验中提炼假说，借助实验观测完成理论的验证、修正与完善。人类认知就在这一迭代机制中不断推进。
 
-然而，这套看似完备的知识生成机制，潜藏着一个深刻却普遍被忽视的局限。人类借助既有的概念框架理解世界，却很少反过来追问概念自身的本质。我们定义“时间”，却无法说清时间本身究竟是什么；我们推演宇宙演化，却始终受困于“宇宙诞生之前存在何物”这类终极形而上学问题。这些困境暴露出人类现有概念与认知体系的内在张力与固有边界。
-
-立于此类认知边界处，既没有确凿定论，也不存在成熟稳定的研究范式。面对未知，历代思想者都曾陷入过这一思想困境。任何旨在超越传统认知框架的理论研究，都必然需要一场根本性的范式跃迁。
+然而，这套看似完备的知识生成机制，潜藏着一个深刻却普遍被忽视的局限。人类借助既有的概念框架理解世界，也一再试图追问概念自身的本质，却始终走不出这一困境 —— 我们定义 "时间"，却说不清时间本身究竟是什么；我们推演宇宙演化，却仍受困于 "宇宙诞生之前存在什么" 这类终极形而上学问题。这些困境暴露出人类现有概念与认知体系的内在张力与固有边界。立于此类认知边界处，既没有确凿定论，也不存在成熟稳定的研究范式。面对未知，历代思想者都曾陷入过这一思想困境。任何旨在超越传统认知框架的理论研究，都必然需要一场根本性的范式跃迁。
 
 在此背景下，ALMA（存在之本原：逻辑必然的元理论架构）提出核心研究问题：人类主观建构的概念体系与认知模型，何以能够与客观现实形成结构对应，并具备实证可检验性？力图跳出表层认知现象，阐明概念体系可检验性的底层逻辑，推导出超越常规认知框架的结论。ALMA由一篇哲学论文与一份在 Agda 中以依赖类型论和范畴论机器可检验的形式化代码构成，二者是同一工作的两面。
 
