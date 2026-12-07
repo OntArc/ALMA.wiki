@@ -2,6 +2,8 @@ Welcome to the ALMA wiki!
 
 Before the core subject is addressed, several foundational concepts are clarified.
 
+Language is a shared symbolic system whose constitutive scaffolding consists of semantic and syntactic conventions; these conventions are non-optional preconditions for the possibility of understanding. Learning internalizes and masters these conventions through use, whereas research encounters tensions at the system's boundaries and proceeds to extend, revise, and reconstruct the conventions themselves. Within a given framework, certainty is conditional, constrained by logical necessity; at the boundaries, where the granularity of perception is limited or the framework proves inadequate, certainty remains open-ended. Conventions, learning, and research thereby advance along a spiral trajectory.
+
 Throughout the development of philosophy, mathematics, physics, and other natural sciences, the construction of all human cognitive systems follows a shared underlying mechanism. Foundational concepts emerge within the constraints of human experience and cognitive capacities; conceptual systems built upon them are then tested and evaluated through empirical evidence and logical deduction. In essence, human knowledge progresses through iterative cycles of hypothesis formulation, empirical testing, and confirmation or falsification.
 
 In its early stages, philosophy grounded its accounts of cosmic origins in cosmogonic or creation-narrative frameworks; mathematics constructs self-consistent logical systems from axioms; physics derives hypotheses from experience and validates, revises, and perfects theories through experimental observation. Human cognition advances within this iterative mechanism.
@@ -27,6 +29,8 @@ Overarching: these determinations constitute a logically necessary metatheoretic
 欢迎来到 ALMA 维基首页！
 
 在切入核心议题之前，先厘清若干基础概念。
+
+语言是以语义与语法约定为构成性骨架的共享符号系统；约定是理解得以可能的不可选择前置条件。学习是在使用中内化并掌握这套约定，研究则是在系统内部遭遇边界张力，进而拓展、修正与重构约定。在给定框架内，确定性受逻辑必然性约束而呈条件性；在边界处，因感知粒度有限或框架不充分，确定性呈开放性。约定、学习与研究由此以螺旋方式发展。
 
 纵观哲学、数学、物理学与其他自然科学的发展，人类所有认知体系的建构均遵循统一的底层机制：基础概念在人类经验与认知的约束下形成，依托这些概念搭建而成的概念体系，再经由实证证据与逻辑推演加以检验与评判。简言之，人类知识的演进，是提出假设、开展实证检验、予以证实或证伪的迭代循环。
 
